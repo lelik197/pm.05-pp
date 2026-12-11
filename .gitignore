@@ -1,0 +1,14 @@
+bin/
+obj/
+tests/bin/
+tests/obj/
+.vs/
+bin/
+obj/
+.vs/
+.DS_Store
+.vscode/
+.idea/
+*.user
+*.suo
+.env
